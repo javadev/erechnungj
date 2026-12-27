@@ -67,7 +67,6 @@ Opening a document from a list and choosing a file in the drop area currently re
 ## Requirements
 
 - Java 17 or newer (a JDK if you compile it yourself)
-- `com.github.javadev:underscore` from [Maven Central](https://central.sonatype.com/artifact/com.github.javadev/underscore)
 - A graphical desktop
 
 ## Installation
