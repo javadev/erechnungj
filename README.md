@@ -72,7 +72,7 @@ Opening a document from a list and choosing a file in the drop area currently re
 
 1. Clone the repository:
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/javadev/erechnungj.git
    ```
 2. Download the underscore-java JAR and save it as `underscore.jar` in the folder that contains `EInvoiceApp.java`.
 3. Open a terminal in that folder, then compile and start the app.
