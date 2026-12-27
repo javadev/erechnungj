@@ -1,5 +1,7 @@
 # E-Rechnung for Desktop (Java Swing)
 
+[![Java CI](https://github.com/javadev/erechnungj/actions/workflows/maven.yml/badge.svg)](https://github.com/javadev/erechnungj/actions/workflows/maven.yml)
+
 E-Rechnung is a desktop app for German e-invoicing. You can create XRechnung invoices for other German businesses, receive and check incoming XML or ZUGFeRD PDFs, and archive the original files for the legally required eight years. The app is built for the business e-invoicing rules that start on 1 January 2027, and it pays special attention to farms that are paid through credit notes their buyers write (self-billing).
 
 This is the Java version of the [E-Rechnung web app](https://erechnungj.github.io). The whole application is one Java file with one library, [underscore-java](https://github.com/javadev/underscore-java), for JSON.
